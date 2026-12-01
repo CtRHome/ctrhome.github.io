@@ -1,6 +1,18 @@
-/* christmas event */
+/* christmas event (odd year) 
 body.default {
     background-image: url("/img/bgrchristmas1.png"),url("/img/bgrchristmas2.png");
+    background-color: #5D67A3;
+    background-size: 100vmax, 100vmax;
+    background-repeat: no-repeat, repeat;
+    background-position: 0 0, 0 184vmax;
+
+    .topnav {background-color: rgb(37, 113, 184)}
+}
+*/
+
+/* christmas event (even year) */
+body.default {
+    background-image: url("/img/bgrchristmas2018_1.png"),url("/img/bgrchristmas2018_2.png");
     background-color: #5D67A3;
     background-size: 100vmax, 100vmax;
     background-repeat: no-repeat, repeat;
