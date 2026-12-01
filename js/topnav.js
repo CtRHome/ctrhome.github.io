@@ -77,6 +77,19 @@
             s.async = true;
             document.body.appendChild(s);
 
+            /* christmas event */
+            if (document.body.className !="holidaygift") {
+            var snowDiv = document.createElement("div");
+            snowDiv.className = "rain";
+            snowDiv.ariaHidden = "true";
+            document.body.appendChild(snowDiv);
+            var snow = document.createElement("script");
+            snow.src = "/js/rain.js";
+            snow.async = true;
+            document.body.appendChild(snow);
+        }
+            
+
     });
 
 })();

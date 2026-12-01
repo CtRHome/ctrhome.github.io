@@ -1,4 +1,4 @@
-/* christmas event 
+/* christmas event */
 body.default {
     background-image: url("/img/bgrchristmas1.png"),url("/img/bgrchristmas2.png");
     background-color: #5D67A3;
@@ -8,9 +8,8 @@ body.default {
 
     .topnav {background-color: rgb(37, 113, 184)}
 }
-*/
 
-/* normal version */
+/* normal version 
 body.default {
     
     background-color: #5D67A3;
@@ -38,7 +37,7 @@ body.default {
     }
 }
 }
-
+*/
 
 body.candyflick {
     background-image: url("https://ctrhome.github.io/img/bg-orange.jpg"),url("https://ctrhome.github.io/img/bg-orange.jpg");
